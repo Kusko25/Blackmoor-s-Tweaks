@@ -30,10 +30,15 @@
       <minGrowthTemperature>-4</minGrowthTemperature>
     </value>
   </Operation>
-  <Operation Class="PatchOperationAdd">
-    <xpath>Defs/ThingDef[defName="Plant_TreeHarbinger"]/plant</xpath>
-    <value>
-      <minGrowthTemperature>-75</minGrowthTemperature>
-    </value>
+  <Operation Class="PatchOperationFindMod">
+    <mods>
+      <li>Anomaly</li>
+    </mods>
+    <match Class="PatchOperationAdd">
+      <xpath>Defs/ThingDef[defName="Plant_TreeHarbinger"]/plant</xpath>
+      <value>
+        <minGrowthTemperature>-75</minGrowthTemperature>
+      </value>
+    </match>
   </Operation>
 </Patch>

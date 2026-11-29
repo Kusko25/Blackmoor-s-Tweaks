@@ -4,5 +4,12 @@
     <li>/</li>
     <li>1.6</li>
     <li IfModActive="Ushanka.GlittertechExpansion">GlittertechExpansion/1.6</li>
+    <li IfModActive="Ludeon.Rimworld.Anomaly">Anomaly/1.6</li>
   </v1.6>
+  <v1.7>
+    <li>/</li>
+    <li>1.7</li>
+    <li IfModActive="als.biotechgravship">BiotechForGravship/1.7</li>
+    <li IfModActive="vanillaexpanded.vfeart">VanillaExpanded/Art/1.7</li>
+  </v1.7>
 </loadFolders>

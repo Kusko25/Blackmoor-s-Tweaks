@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationRemove">
+        <xpath>Defs/ThingDef[defName="BfG_SubcoreEncoder" or defName="BfG_SubcoreSoftscanner" or defName="BfG_SubcoreRipscanner" or defName="BfG_MechBooster" or defName="BfG_WastepackAtomizer"]/terrainAffordanceNeeded</xpath>
+    </Operation>
+</Patch>

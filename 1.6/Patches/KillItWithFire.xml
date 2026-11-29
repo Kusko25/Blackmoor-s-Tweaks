@@ -1,33 +1,37 @@
 <?xml version="1.0" encoding="utf-8" ?>
 <Patch>
-  <Operation Class="PatchOperationReplace">
-    <xpath>Defs/TerrainDef[defName="InsectSludge"]/statBases/Flammability</xpath>
-    <value>
-      <Flammability>0.8</Flammability>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>Defs/ThingDef[defName="EggSac"]/statBases/Flammability</xpath>
-    <value>
-      <Flammability>0.8</Flammability>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>Defs/ThingDef[defName="BurrowWall"]/statBases/Flammability</xpath>
-    <value>
-      <Flammability>0.8</Flammability>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>Defs/TerrainDef[defName="Flesh"]/statBases/Flammability</xpath>
-    <value>
-      <Flammability>0.8</Flammability>
-    </value>
-  </Operation>
-  <Operation Class="PatchOperationReplace">
-    <xpath>Defs/ThingDef[defName="Fleshmass"]/statBases/Flammability</xpath>
-    <value>
-      <Flammability>0.8</Flammability>
-    </value>
+  <Operation Class="PatchOperationSequence">
+    <operations>
+      <li Class="PatchOperationReplace" MayRequire="Ludeon.Rimworld.Odyssey">
+        <xpath>Defs/TerrainDef[defName="InsectSludge"]/statBases/Flammability</xpath>
+        <value>
+          <Flammability>0.8</Flammability>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace" MayRequire="Ludeon.Rimworld.Odyssey">
+        <xpath>Defs/ThingDef[defName="EggSac"]/statBases/Flammability</xpath>
+        <value>
+          <Flammability>0.8</Flammability>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace" MayRequire="Ludeon.Rimworld.Odyssey">
+        <xpath>Defs/ThingDef[defName="BurrowWall"]/statBases/Flammability</xpath>
+        <value>
+          <Flammability>0.8</Flammability>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace" MayRequire="Ludeon.Rimworld.Anomaly">
+        <xpath>Defs/TerrainDef[defName="Flesh"]/statBases/Flammability</xpath>
+        <value>
+          <Flammability>0.8</Flammability>
+        </value>
+      </li>
+      <li Class="PatchOperationReplace" MayRequire="Ludeon.Rimworld.Anomaly">
+        <xpath>Defs/ThingDef[defName="Fleshmass"]/statBases/Flammability</xpath>
+        <value>
+          <Flammability>0.8</Flammability>
+        </value>
+      </li>
+    </operations>
   </Operation>
 </Patch>

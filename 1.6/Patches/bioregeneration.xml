@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<Patch>
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="BiosculpterPod"]/comps/li[key="bioregeneration"]/bodyPartsToRestore</xpath>
+        <value>
+            <li>Heart</li>
+            <li>Lung</li>
+            <li>Kidney</li>
+            <li>Liver</li>
+            <li>Lung</li>
+            <li>Arm</li>
+            <li>Shoulder</li>
+            <li>Leg</li>
+            <li>Femur</li>
+            <li>Tibia</li>
+            <li>Foot</li>
+            <li>Hand</li>
+            <li>Humerus</li>
+            <li>Radius</li>
+            <li>Jaw</li>
+            <li>Spine</li>
+            <li>Stomach</li>
+        </value>
+    </Operation>
+
+    <Operation Class="PatchOperationAdd">
+        <xpath>Defs/ThingDef[defName="BiosculpterPod"]/comps/li[key="bioregeneration"]/conditionsToPossiblyCure</xpath>
+        <value>
+            <li>ChemicalDamageModerate</li>
+            <li>ChemicalDamageSevere</li>
+            <li MayRequire="Ludeon.RimWorld.Biotech">InfantIllness</li>
+            <li MayRequire="Ludeon.RimWorld.Biotech">XenogermLossShock</li>
+            <li MayRequire="Ludeon.RimWorld.Biotech">XenogermReplicating</li>
+            <li MayRequire="Ludeon.RimWorld.Biotech">ScanningSickness</li>
+            <li MayRequire="Ludeon.RimWorld.Biotech">OvumExtracted</li>
+            <li MayRequire="Ludeon.RimWorld.Royalty">BloodRot</li>
+            <li MayRequire="Ludeon.RimWorld.Royalty">Abasia</li>
+            <li MayRequire="Ludeon.RimWorld.Anomaly">CrumblingMind</li>
+            <li>Alzheimers</li>
+            <li>Malnutrition</li>
+            <li>ToxicBuildup</li>
+            <li>Sterilized</li>
+            <li>OrganDecay</li>
+            <li>Carcinoma</li>
+            <li>HeartAttack</li>
+            <li>ResurrectionPsychosis</li>
+        </value>
+    </Operation>
+</Patch>
